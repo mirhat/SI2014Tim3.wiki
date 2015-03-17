@@ -1,4 +1,5 @@
 **Ilvana**: Da li se slažete da se ovaj razgovor snima?
+
 **Dean**: Da
 
 Ilvana: Da li već posjedujete informacioni sistem?
