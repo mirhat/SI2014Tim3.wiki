@@ -56,6 +56,7 @@ međugradske,međukantonalne .
 **Dean**: Imat ćemo odgovorne ljude iz poslovodstva koji će to raditi, i koji mogu da modifikuju autobuske linije, i imat ćemo ljude koji prodaju karte na osnovu već definisanih linija i ne mogu da ih mijenjaju.
 
 **Ilvana**: Prilikom evidencije nekog busa, šta sve bilježite (broj mjesta, broj busa,....)
+
 **Dean**: Nije bitno, možda eto model autobusa i kapacitet i tablice i to je sasvim dovoljno.
 
 **Ilvana**: Ako su duže relacije da li ćemo imati više vozača?
@@ -71,16 +72,21 @@ međugradske,međukantonalne .
 **Dean**: Bitni su vozači ali u smislu da ih evidentiramo i dodijelimo nekoj liniji.Bitni su ljudi koji prodaju karte koji mogu napravit rezervaciju, obrisat rezervaciju, prodat kartu i stornirat kartu i da se čovjeku vrate pare. Potrebna je ta neka evidencija autobuskih linija, autobusa vozača i itd i to će raditi poslovođe, i jedna funkcija koja ce biti dodjiljena nekom od tih poslovođa koji će imati mogučnost da dodaje korisnike u sistem.
 
 **Ilvana**: Prilikom evidencije radnika koje informacije trebaju biti zabilježene?
+
 **Dean**: Ime i prezime je sasvim dovoljno.
 
 **Ilvana**: Ko ima pristup nalozima i evidencijama?
+
 **Dean**: maloprije sam vam reko,znači imate ljude koji prodaju karte i oni mogu prodat, vratit i stornirat kartu, napravit i obrisat rezervaciju a sve ostale funkcije imaju poslovođe i eventualno neki administrator koji može sve.
 
 **Ilvana**: Koji su Vam izvještaji neophodni i od čega treba da se sastoje?
+
 **Dean**: Izvještaj o prodanim kartama za određeni period, onda Izvještaj o određenim autobuskim linijama za određeni period, Izvještaj po vozačima gdje se može odretiti značina kojim linijama je vozio.
 
 **Ilvana**: Ko ima pristup izvještajima?
+
 **Dean**: Poslovođa.
 
 **Ilvana**: Postoje li neki zahtjevi koje nismo pokrili, a na koje biste željeli da posebno obratimo pažnju?
+
 **Dean**: Nema ništa za sad specifično.
