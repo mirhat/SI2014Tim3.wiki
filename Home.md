@@ -1,5 +1,5 @@
 **Članovi tima:**
-* Ilvana Brankovic - vođa tima
+* Ilvana Branković - vođa tima
 * Sumeja Botulja
 * Fahrudin Brbutović
 * Saudin Ademović
